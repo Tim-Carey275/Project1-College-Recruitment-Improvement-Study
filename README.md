@@ -16,7 +16,7 @@
 #### Then use Python to bring in your datasets into your coding environment, 
 #### and explore the datasets further to identify what cleaning actions you will perform on the data.
 
-#### Part 3 Data Analysis and Visualization: 
+#### Part 3 Data Analysis and Visualization: See "Project_1_Non-Majors_Survey_part3" file
 #### Using cleaned dataset, perform analysis to answer your data science questions. 
 #### Your answers will be displayed using plotting techniques. 
 #### You will house your project and associated files on your Project 1 repository on GitHub.
