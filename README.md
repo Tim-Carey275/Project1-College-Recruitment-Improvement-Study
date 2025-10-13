@@ -11,7 +11,7 @@
 #### Part 1 Data Study Questions: See "Project1-Part1-DataStudyQuestions" file
 #### Formulate the data study questions that you will answer in your analysis. You will also be assigned questions to answer.
 
-#### Part 2 Data Exploration and Cleaning: 
+#### Part 2 Data Exploration and Cleaning: See "Project_1_Non-Majors_Survey" file
 #### The datasets provided are messy. Explore the datasets in Excel. 
 #### Then use Python to bring in your datasets into your coding environment, 
 #### and explore the datasets further to identify what cleaning actions you will perform on the data.
