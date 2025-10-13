@@ -2,13 +2,13 @@
 # Project 1 Repository
 
 # Tim Carey - CMP 262
-## 9/9/2025
+## 9/9/2025 - 10/12/2025
 
 ### Goal: Perform exploratory data analysis of the CCM Computing Courses Entry Surveys. 
 ### Provide insights that can help the Information Technologies department increase enrollment in computing classes.
 ### Follow the Exploratory Data Analysis process to provide these recommendations over the next month. 
 
-#### Part 1 Data Study Questions: 
+#### Part 1 Data Study Questions: See "Project1-Part1-DataStudyQuestions" file
 #### Formulate the data study questions that you will answer in your analysis. You will also be assigned questions to answer.
 
 #### Part 2 Data Exploration and Cleaning: 

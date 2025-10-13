@@ -1,0 +1,20 @@
+# Project1-Part1-Data-Study-Questions
+
+# Tim Carey - CMP 262
+## 10/12/2025
+
+#### Part 1 Data Study Questions: 
+#### Formulate the data study questions that you will answer in your analysis. You will also be assigned questions to answer.
+
+#### Questions for data study are listed below. Selected questions show an asterisks symbol (*)
+
+
+#### * What is the most common age for the class (question 13) in 2020? Is it the same in 2024?
+
+#### ** What is the ratio of gender for each class (question 11) in 2020? Is it the same after 4 years (2024)?
+
+#### *** What is the top 5 group of common motivations for question 2 per CMP course in 2024?
+
+#### In question 5, what is the top 3 most common answer (how did you hear about CCM) for the 2020 dataset? What about the 2024 dataset?
+
+#### **** What is the top 5 most interested courses to take next (question 10) in 2024?
