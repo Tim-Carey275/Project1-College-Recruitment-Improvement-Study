@@ -21,5 +21,19 @@
 #### Your answers will be displayed using plotting techniques. 
 #### You will house your project and associated files on your Project 1 repository on GitHub.
 
+
+#### NOTE TO READER: Files uploaded in order of Project sections (Part 1 - 3)
+
+#### "Project1-Part1-DataStudyQuestions" - Final Submission, Data Study Questions, Part 1
+
+#### "Project_1_Non-Majors_Survey" - Jupyter Notebook, Part 2, Data Exploration & Cleaning
+#### "Non-Majors Survey Results - Fall 2020" - Original Non-Major Survey data
+#### "Non-Majors Survey Results - Fall 2024" - Original Non-Major Survey data
+#### "NEW_Non-Majors Survey Results - Fall 2020" - Original Non-Major Survey data
+#### "NEW_Non-Majors Survey Results - Fall 2024" - Original Non-Major Survey data
+
+#### "Project_1_Non-Majors_Survey_part3" - Jupyter Notebook, Part 3, Data Analysis
+
+
 #### Part 4 Improve your plots: 
 #### Provide and receive feedback to/from classmates via a Discussion Forum.
